@@ -9,6 +9,20 @@ biểu cảm và bật ra một từ tiếng Anh mới theo chủ đề bạn th
 **[Tải bản mới nhất](https://github.com/SShirot/shivy-releases/releases/latest)**: mở mục
 **Assets** và tải file `Shivi_<phiên bản>_x64-setup.exe`.
 
+Chỉ cần cài **một lần**: từ v0.2.0, Shivi tự cập nhật lên bản mới. App kiểm tra khi mở và
+mỗi 6 tiếng, hoặc bạn có thể chuột phải vào nhân vật → **Kiểm tra cập nhật**. Đang dùng
+v0.1.0 thì hãy cài v0.2.0 bằng tay một lần.
+
+## ✨ Tính năng
+
+- Nhân vật đi dạo, ngồi, ngủ, leo mép màn hình trên thanh taskbar.
+- Bấm vào để học từ mới theo chủ đề và trình độ bạn chọn, kèm phiên âm, nghĩa tiếng Việt,
+  câu ví dụ và giọng đọc.
+- Ôn tập thông minh: từ chưa thuộc được nhắc lại nhiều hơn.
+- **Nhiều màn hình:** kéo hoặc ném nhân vật từ màn hình này sang màn hình khác.
+- Hai chế độ hiển thị: chỉ khi ở màn hình desktop, hoặc luôn hiện (tự ẩn khi chơi game,
+  xem phim toàn màn hình).
+
 ## Cài đặt
 
 1. Chạy file vừa tải (không cần quyền admin).
@@ -24,7 +38,8 @@ biểu cảm và bật ra một từ tiếng Anh mới theo chủ đề bạn th
 
 - **Bấm** vào nhân vật để học từ mới (🔊 để nghe phát âm).
 - **Biết rồi / Chưa nhớ**: từ chưa thuộc sẽ được nhắc lại nhiều hơn.
-- **Kéo thả** hoặc ném nhân vật lên cao. Thả sát mép màn hình thì nhân vật bám tường.
+- **Kéo thả** hoặc ném nhân vật lên cao, hoặc ném sang màn hình bên cạnh. Thả sát mép
+  ngoài của màn hình thì nhân vật bám tường.
 - **Chuột phải** vào nhân vật hoặc icon ở khay hệ thống để mở menu.
 
 ## Yêu cầu
