@@ -6,7 +6,7 @@ biểu cảm và bật ra một từ tiếng Anh mới theo chủ đề bạn th
 
 ## ⬇️ Tải về
 
-**[Tải bản mới nhất](https://github.com/SShirot/shivy-releases/releases/latest)**: mở mục
+**[Tải bản mới nhất](https://github.com/SShirot/shivi-releases/releases/latest)**: mở mục
 **Assets** và tải file `Shivi_<phiên bản>_x64-setup.exe`.
 
 Chỉ cần cài **một lần**: từ v0.2.0, Shivi tự cập nhật lên bản mới. App kiểm tra khi mở và
@@ -48,7 +48,7 @@ Windows 10/11 64-bit. WebView2 có sẵn trên Windows 11; trên Windows 10, b�
 
 ## Góp ý
 
-Gặp lỗi hoặc có ý tưởng, hãy mở một [Issue](https://github.com/SShirot/shivy-releases/issues).
+Gặp lỗi hoặc có ý tưởng, hãy mở một [Issue](https://github.com/SShirot/shivi-releases/issues).
 
 ---
 
